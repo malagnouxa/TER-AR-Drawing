@@ -11,9 +11,9 @@ L'application permet d'enregistrer les coordonnées spatiales (X, Y, Z) du tél�
 
 ---
 
-## 🛠️ Guide d'installation pour l'équipe (Important)
+## 🛠️ Guide d'installation pour l'équipe
 
-Pour que le projet compile correctement sur des téléphones Android récents (ex: Android 13+, Samsung S23+), **vous devez respecter ces versions** lors de l'ouverture du projet dans Unity :
+Pour que le projet compile correctement sur des téléphones Android récents (ex: Android 13+), **vous devez respecter ces versions** lors de l'ouverture du projet dans Unity :
 
 1. **Unity Version :** `2019.4.41f2 LTS`
 2. **Modules requis (via Unity Hub) :** `Android Build Support`, `OpenJDK`, et `Android SDK & NDK Tools`.
